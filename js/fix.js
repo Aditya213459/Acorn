@@ -1,0 +1,12 @@
+import {load,save,get,esc,mdi,math,mistakeInfo} from './store.js';
+import {session} from './practice.js';
+export async function mountFix(el){const mcq=await get('data/questions.json'),notes=await get('data/notes.json'),nm=Object.fromEntries(notes.map(n=>[n.id,n.title]));
+ const by=Object.fromEntries(mcq.map(q=>[q.id,{...q,type:'mcq'}]));notes.forEach(n=>n.qs.forEach((x,i)=>by[n.id+'#'+i]={id:n.id+'#'+i,ch:n.id,subj:n.subj,q:x.q,a:x.a,type:'work'}));
+ let subj='All';const again=()=>mountFix(el);
+ const draw=()=>{const m=load().mistakes||{},all=Object.keys(m).filter(k=>by[k]).map(k=>({...by[k],...mistakeInfo(m[k])})).sort((a,b)=>b.at-a.at),list=all.filter(q=>subj==='All'||q.subj===subj),subs=['All',...new Set(all.map(q=>q.subj))];
+  if(!all.length){el.innerHTML='<h1>Fix</h1><p class="lead">No mistakes to fix. Anything you miss lands here so you can retry it until it sticks.</p><a class="btn main" href="#/practice">Start practising</a>';return}
+  const sizes=[...new Set([5,10].filter(k=>k<list.length)),list.length];
+  el.innerHTML=`<h1>Fix</h1><p class="lead">${all.length} question${all.length>1?'s':''} to fix. Get each one right twice and it leaves this list.</p><div class="chips">${subs.map(s=>`<button type="button" aria-pressed="${s===subj}">${s}</button>`).join('')}</div><div class="row">${list.length?sizes.map((k,ix)=>`<button class="btn ${ix===sizes.length-1&&sizes.length===1?'main':''}" data-n="${k}" type="button">${k===list.length?'Retry all ('+k+')':'Retry '+k}</button>`).join(''):''}</div><div id="ml" style="margin-top:14px">${list.map(q=>`<details class="sol"><summary><span>${esc(nm[q.ch]||'')}</span> · ${q.type==='mcq'?esc(q.q):mdi(q.q)} <small class="badge">${q.c}/2</small></summary><div class="ans">${q.type==='mcq'?`<b>Answer:</b> ${esc(q.o[q.a])}<br>${esc(q.e)}`:mdi(q.a)}<div class="row"><a class="btn" href="#/learn/${q.ch}">Read the note</a><button class="btn" data-fx="${q.id}" type="button">I've got this</button></div></div></details>`).join('')}</div>`;
+  el.querySelectorAll('.chips button').forEach(b=>b.onclick=()=>{subj=b.textContent;draw()});
+  el.querySelectorAll('[data-n]').forEach(b=>b.onclick=()=>{const k=+b.dataset.n,pick=[...list].map(x=>[Math.random(),x]).sort((a,b)=>a[0]-b[0]).slice(0,k).map(x=>x[1]);session(el,pick,nm,again,{label:'Retry',back:'Back to Fix'})});
+  el.querySelectorAll('[data-fx]').forEach(b=>b.onclick=()=>{const s=load();delete (s.mistakes||{})[b.dataset.fx];save(s);draw()});math(el)};draw()}

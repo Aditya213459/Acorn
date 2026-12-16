@@ -1,0 +1,2480 @@
+[
+{
+"id": "k1",
+"ch": "phy-02",
+"subj": "Physics",
+"q": "A car starts from rest and accelerates uniformly at 2 m/s² for 5 s. How far does it travel?",
+"o": [
+"25 m",
+"10 m",
+"50 m",
+"12.5 m"
+],
+"a": 0,
+"e": "s = ut + ½at² = 0 + ½ × 2 × 25 = 25 m."
+},
+{
+"id": "k2",
+"ch": "phy-02",
+"subj": "Physics",
+"q": "A ball is thrown straight up at 20 m/s. Taking g = 10 m/s², what maximum height does it reach?",
+"o": [
+"10 m",
+"20 m",
+"40 m",
+"200 m"
+],
+"a": 1,
+"e": "At the top v = 0, so v² = u² − 2gh gives h = 400 / 20 = 20 m."
+},
+{
+"id": "k3",
+"ch": "phy-03",
+"subj": "Physics",
+"q": "For a fixed launch speed on level ground, which angle gives the maximum range?",
+"o": [
+"30°",
+"60°",
+"45°",
+"90°"
+],
+"a": 2,
+"e": "R = u² sin2θ / g is largest when sin2θ = 1, so θ = 45°."
+},
+{
+"id": "l1",
+"ch": "phy-04",
+"subj": "Physics",
+"q": "A net force of 10 N acts on a 2 kg block. What is its acceleration?",
+"o": [
+"0.2 m/s²",
+"20 m/s²",
+"12 m/s²",
+"5 m/s²"
+],
+"a": 3,
+"e": "a = F / m = 10 / 2 = 5 m/s²."
+},
+{
+"id": "l2",
+"ch": "phy-04",
+"subj": "Physics",
+"q": "Which statement about a Newton's third-law pair is correct?",
+"o": [
+"Both forces act on the same body",
+"They are equal and opposite and act on different bodies",
+"They cancel each other",
+"They exist only when bodies touch"
+],
+"a": 1,
+"e": "The pair acts on two different bodies, so the forces never cancel on a single body."
+},
+{
+"id": "l3",
+"ch": "phy-04",
+"subj": "Physics",
+"q": "A 1000 kg lift accelerates upward at 2 m/s². Taking g = 10 m/s², what is the cable tension?",
+"o": [
+"12000 N",
+"8000 N",
+"10000 N",
+"2000 N"
+],
+"a": 0,
+"e": "T − mg = ma, so T = m(g + a) = 1000 × 12 = 12000 N."
+},
+{
+"id": "e1",
+"ch": "phy-05",
+"subj": "Physics",
+"q": "A 10 N force moves a body 5 m, with the force at 60° to the displacement. How much work is done?",
+"o": [
+"50 J",
+"25 J",
+"43.3 J",
+"0 J"
+],
+"a": 1,
+"e": "W = Fd cosθ = 10 × 5 × 0.5 = 25 J."
+},
+{
+"id": "e2",
+"ch": "phy-05",
+"subj": "Physics",
+"q": "What is the kinetic energy of a 2 kg body moving at 3 m/s?",
+"o": [
+"3 J",
+"6 J",
+"9 J",
+"18 J"
+],
+"a": 2,
+"e": "KE = ½mv² = ½ × 2 × 9 = 9 J."
+},
+{
+"id": "e3",
+"ch": "phy-05",
+"subj": "Physics",
+"q": "A machine does 600 J of work in 20 s. What is its power?",
+"o": [
+"12000 W",
+"580 W",
+"0.03 W",
+"30 W"
+],
+"a": 3,
+"e": "P = W / t = 600 / 20 = 30 W."
+},
+{
+"id": "m1",
+"ch": "chem-01",
+"subj": "Chemistry",
+"q": "How many moles are in 18 g of water (molar mass 18 g/mol)?",
+"o": [
+"1",
+"0.5",
+"18",
+"2"
+],
+"a": 0,
+"e": "n = m / M = 18 / 18 = 1 mol."
+},
+{
+"id": "m2",
+"ch": "chem-01",
+"subj": "Chemistry",
+"q": "How many molecules are in 0.5 mol of a substance?",
+"o": [
+"6.022 × 10²³",
+"3.011 × 10²³",
+"1.204 × 10²⁴",
+"3.011 × 10²²"
+],
+"a": 1,
+"e": "N = 0.5 × 6.022 × 10²³ = 3.011 × 10²³."
+},
+{
+"id": "m3",
+"ch": "chem-01",
+"subj": "Chemistry",
+"q": "4 g of NaOH (molar mass 40 g/mol) is dissolved to make 500 mL of solution. What is the molarity?",
+"o": [
+"0.1 M",
+"0.5 M",
+"0.2 M",
+"2 M"
+],
+"a": 2,
+"e": "Moles = 4 / 40 = 0.1. Volume = 0.5 L. Molarity = 0.1 / 0.5 = 0.2 M."
+},
+{
+"id": "p1",
+"ch": "chem-03",
+"subj": "Chemistry",
+"q": "Which of these has the largest atomic radius?",
+"o": [
+"Li",
+"Na",
+"K",
+"Rb"
+],
+"a": 3,
+"e": "Radius increases down a group as shells are added, and Rb is the lowest of these."
+},
+{
+"id": "p2",
+"ch": "chem-03",
+"subj": "Chemistry",
+"q": "Which of these has the highest first ionisation energy?",
+"o": [
+"N",
+"Li",
+"Be",
+"B"
+],
+"a": 0,
+"e": "Ionisation energy rises across a period, and nitrogen's half-filled 2p subshell makes it especially high."
+},
+{
+"id": "p3",
+"ch": "chem-03",
+"subj": "Chemistry",
+"q": "Which element is the most electronegative?",
+"o": [
+"Oxygen",
+"Fluorine",
+"Chlorine",
+"Nitrogen"
+],
+"a": 1,
+"e": "Fluorine is at the top right of the table (excluding noble gases) and has the highest electronegativity."
+},
+{
+"id": "q1",
+"ch": "math-04",
+"subj": "Mathematics",
+"q": "What are the roots of x² − 5x + 6 = 0?",
+"o": [
+"1 and 6",
+"−2 and −3",
+"2 and 3",
+"−1 and 6"
+],
+"a": 2,
+"e": "x² − 5x + 6 = (x − 2)(x − 3), so x = 2 or 3."
+},
+{
+"id": "q2",
+"ch": "math-04",
+"subj": "Mathematics",
+"q": "What is the sum of the roots of 2x² − 6x + 1 = 0?",
+"o": [
+"−3",
+"1/2",
+"6",
+"3"
+],
+"a": 3,
+"e": "Sum = −b/a = 6 / 2 = 3."
+},
+{
+"id": "q3",
+"ch": "math-04",
+"subj": "Mathematics",
+"q": "What is the nature of the roots of x² + 2x + 5 = 0?",
+"o": [
+"Complex",
+"Real and distinct",
+"Real and equal",
+"Cannot tell"
+],
+"a": 0,
+"e": "D = 4 − 20 = −16, which is negative, so the roots are complex conjugates."
+},
+{
+"id": "t1",
+"ch": "math-03",
+"subj": "Mathematics",
+"q": "If sinθ = 3/5 and θ is in the first quadrant, what is cosθ?",
+"o": [
+"3/4",
+"4/5",
+"5/4",
+"2/5"
+],
+"a": 1,
+"e": "cos²θ = 1 − 9/25 = 16/25, so cosθ = 4/5 (positive in quadrant I)."
+},
+{
+"id": "t2",
+"ch": "math-03",
+"subj": "Mathematics",
+"q": "If sinθ = 1/2, what is cos2θ?",
+"o": [
+"√3/2",
+"0",
+"1/2",
+"1"
+],
+"a": 2,
+"e": "cos2θ = 1 − 2sin²θ = 1 − 2 × 1/4 = 1/2."
+},
+{
+"id": "c1",
+"ch": "bio-08",
+"subj": "Biology",
+"q": "Which organelle is the main site of aerobic respiration and ATP production?",
+"o": [
+"Ribosome",
+"Golgi body",
+"Lysosome",
+"Mitochondrion"
+],
+"a": 3,
+"e": "Mitochondria carry out aerobic respiration and produce most of the cell's ATP."
+},
+{
+"id": "c2",
+"ch": "bio-08",
+"subj": "Biology",
+"q": "80S ribosomes are found in the cytoplasm of which cells?",
+"o": [
+"Eukaryotic cells",
+"Bacteria",
+"Cyanobacteria",
+"Mycoplasma"
+],
+"a": 0,
+"e": "Prokaryotes have 70S ribosomes. Eukaryotic cytoplasmic ribosomes are 80S."
+},
+{
+"id": "c3",
+"ch": "bio-08",
+"subj": "Biology",
+"q": "What is the main component of the fungal cell wall?",
+"o": [
+"Cellulose",
+"Chitin",
+"Peptidoglycan",
+"Pectin"
+],
+"a": 1,
+"e": "Fungal cell walls are made of chitin. Plant walls are cellulose and bacterial walls contain peptidoglycan."
+},
+{
+"id": "phy-01-m1",
+"ch": "phy-01",
+"subj": "Physics",
+"q": "Which pair of quantities has the same dimensions?",
+"o": [
+"Force and pressure",
+"Momentum and energy",
+"Work and torque",
+"Power and work"
+],
+"a": 2,
+"e": "Both work and torque have dimensions ML²T⁻²."
+},
+{
+"id": "phy-01-m2",
+"ch": "phy-01",
+"subj": "Physics",
+"q": "How many significant figures are in 0.00450?",
+"o": [
+"2",
+"4",
+"5",
+"3"
+],
+"a": 3,
+"e": "Leading zeros are not significant. The digits 4, 5 and the trailing 0 are, so there are 3."
+},
+{
+"id": "phy-01-m3",
+"ch": "phy-01",
+"subj": "Physics",
+"q": "What is the dimensional formula of pressure?",
+"o": [
+"ML⁻¹T⁻²",
+"MLT⁻²",
+"ML²T⁻²",
+"ML⁻²T⁻²"
+],
+"a": 0,
+"e": "Pressure = force / area = MLT⁻² / L² = ML⁻¹T⁻²."
+},
+{
+"id": "phy-02-m1",
+"ch": "phy-02",
+"subj": "Physics",
+"q": "What does the slope of a velocity-time graph give?",
+"o": [
+"Displacement",
+"Acceleration",
+"Speed",
+"Jerk"
+],
+"a": 1,
+"e": "Slope of v-t is dv/dt, which is acceleration."
+},
+{
+"id": "phy-03-m1",
+"ch": "phy-03",
+"subj": "Physics",
+"q": "Two perpendicular vectors have magnitudes 3 and 4. What is the magnitude of their resultant?",
+"o": [
+"1",
+"7",
+"5",
+"12"
+],
+"a": 2,
+"e": "R = √(3² + 4²) = 5."
+},
+{
+"id": "phy-03-m2",
+"ch": "phy-03",
+"subj": "Physics",
+"q": "Two projectiles are launched with the same speed at 30° and 60°. How do their ranges compare?",
+"o": [
+"Range at 30° is larger",
+"Range at 60° is larger",
+"They are equal",
+"Cannot be said"
+],
+"a": 2,
+"e": "R = u² sin2θ / g and sin60° = sin120°, so complementary angles give equal ranges."
+},
+{
+"id": "phy-06-m1",
+"ch": "phy-06",
+"subj": "Physics",
+"q": "What is the moment of inertia of a thin ring of mass M and radius R about an axis through its centre, perpendicular to its plane?",
+"o": [
+"½MR²",
+"⅖MR²",
+"¼MR²",
+"MR²"
+],
+"a": 3,
+"e": "All the mass is at distance R, so I = MR²."
+},
+{
+"id": "phy-06-m2",
+"ch": "phy-06",
+"subj": "Physics",
+"q": "An ice skater pulls her arms in while spinning. What happens to her angular speed?",
+"o": [
+"Increases",
+"Decreases",
+"Stays the same",
+"Becomes zero"
+],
+"a": 0,
+"e": "Angular momentum Iω is conserved. I decreases, so ω increases."
+},
+{
+"id": "phy-06-m3",
+"ch": "phy-06",
+"subj": "Physics",
+"q": "A 10 N force acts perpendicular to a spanner at 0.5 m from the pivot. What is the torque?",
+"o": [
+"20 N·m",
+"5 N·m",
+"0.05 N·m",
+"10 N·m"
+],
+"a": 1,
+"e": "τ = rF = 0.5 × 10 = 5 N·m."
+},
+{
+"id": "phy-07-m1",
+"ch": "phy-07",
+"subj": "Physics",
+"q": "At a height equal to Earth's radius above the surface, g becomes:",
+"o": [
+"g/2",
+"g/9",
+"g/4",
+"2g"
+],
+"a": 2,
+"e": "g' = gR²/(R + h)² = gR²/(2R)² = g/4."
+},
+{
+"id": "phy-07-m2",
+"ch": "phy-07",
+"subj": "Physics",
+"q": "What is the approximate escape velocity from Earth's surface?",
+"o": [
+"7.9 km/s",
+"3 km/s",
+"30 km/s",
+"11.2 km/s"
+],
+"a": 3,
+"e": "Escape velocity from Earth is about 11.2 km/s. 7.9 km/s is the orbital speed near the surface."
+},
+{
+"id": "phy-07-m3",
+"ch": "phy-07",
+"subj": "Physics",
+"q": "Kepler's second law (equal areas in equal times) follows from conservation of:",
+"o": [
+"Angular momentum",
+"Energy",
+"Linear momentum",
+"Mass"
+],
+"a": 0,
+"e": "Gravity is a central force, so angular momentum about the Sun is conserved."
+},
+{
+"id": "phy-08-m1",
+"ch": "phy-08",
+"subj": "Physics",
+"q": "What is the SI unit of Young's modulus?",
+"o": [
+"N",
+"N/m²",
+"N·m",
+"m²/N"
+],
+"a": 1,
+"e": "Y = stress / strain and strain is dimensionless, so the unit is N/m² (pascal)."
+},
+{
+"id": "phy-08-m2",
+"ch": "phy-08",
+"subj": "Physics",
+"q": "Hooke's law holds approximately within the:",
+"o": [
+"Plastic region",
+"Any stress",
+"Elastic limit",
+"Breaking point"
+],
+"a": 2,
+"e": "Stress is proportional to strain only in the elastic (proportional) region."
+},
+{
+"id": "phy-08-m3",
+"ch": "phy-08",
+"subj": "Physics",
+"q": "A wire of length L and area A with Young's modulus Y is stretched by force F. Its extension is:",
+"o": [
+"FA / LY",
+"AY / FL",
+"F / ALY",
+"FL / AY"
+],
+"a": 3,
+"e": "Y = (F/A) / (ΔL/L), so ΔL = FL / AY."
+},
+{
+"id": "phy-09-m1",
+"ch": "phy-09",
+"subj": "Physics",
+"q": "What is the gauge pressure at 10 m depth in water? (ρ = 1000 kg/m³, g = 10 m/s²)",
+"o": [
+"10⁵ Pa",
+"10³ Pa",
+"10⁴ Pa",
+"10⁶ Pa"
+],
+"a": 0,
+"e": "P = ρgh = 1000 × 10 × 10 = 10⁵ Pa."
+},
+{
+"id": "phy-09-m2",
+"ch": "phy-09",
+"subj": "Physics",
+"q": "According to Bernoulli's principle, where a fluid moves faster its pressure is:",
+"o": [
+"Higher",
+"Lower",
+"The same",
+"Zero"
+],
+"a": 1,
+"e": "For horizontal flow, higher speed means lower pressure."
+},
+{
+"id": "phy-09-m3",
+"ch": "phy-09",
+"subj": "Physics",
+"q": "At terminal velocity, the net force on a sphere falling through a viscous fluid is:",
+"o": [
+"Downward",
+"Upward",
+"Zero",
+"Equal to its weight"
+],
+"a": 2,
+"e": "Weight balances buoyancy plus viscous drag, so there is no acceleration."
+},
+{
+"id": "phy-10-m1",
+"ch": "phy-10",
+"subj": "Physics",
+"q": "How much heat raises 2 kg of water by 10 °C? (c = 4200 J/kg·K)",
+"o": [
+"8400 J",
+"42000 J",
+"420000 J",
+"84000 J"
+],
+"a": 3,
+"e": "Q = mcΔT = 2 × 4200 × 10 = 84000 J."
+},
+{
+"id": "phy-10-m2",
+"ch": "phy-10",
+"subj": "Physics",
+"q": "Which mode of heat transfer does not need a material medium?",
+"o": [
+"Conduction",
+"Convection",
+"Radiation",
+"All of them"
+],
+"a": 2,
+"e": "Radiation travels as electromagnetic waves, even through a vacuum."
+},
+{
+"id": "phy-10-m3",
+"ch": "phy-10",
+"subj": "Physics",
+"q": "If the coefficient of linear expansion is α, the coefficient of area expansion is:",
+"o": [
+"2α",
+"α/2",
+"α",
+"3α"
+],
+"a": 0,
+"e": "For small expansions β = 2α and γ = 3α."
+},
+{
+"id": "phy-11-m1",
+"ch": "phy-11",
+"subj": "Physics",
+"q": "In an isothermal expansion of an ideal gas, the heat absorbed equals:",
+"o": [
+"The change in internal energy",
+"The work done by the gas",
+"Zero",
+"The negative of the work done"
+],
+"a": 1,
+"e": "ΔU = 0 for an ideal gas at constant T, so Q = W."
+},
+{
+"id": "phy-11-m2",
+"ch": "phy-11",
+"subj": "Physics",
+"q": "Which statement is true for an adiabatic process?",
+"o": [
+"ΔU = 0",
+"W = 0",
+"Q = 0",
+"ΔT = 0"
+],
+"a": 2,
+"e": "Adiabatic means no heat exchange with the surroundings."
+},
+{
+"id": "phy-11-m3",
+"ch": "phy-11",
+"subj": "Physics",
+"q": "What is the efficiency of a Carnot engine working between 600 K and 300 K?",
+"o": [
+"25%",
+"75%",
+"100%",
+"50%"
+],
+"a": 3,
+"e": "η = 1 − T₂/T₁ = 1 − 300/600 = 50%."
+},
+{
+"id": "phy-12-m1",
+"ch": "phy-12",
+"subj": "Physics",
+"q": "The average translational kinetic energy of a gas molecule depends only on:",
+"o": [
+"Absolute temperature",
+"Pressure",
+"Volume",
+"Nature of the gas"
+],
+"a": 0,
+"e": "Average KE = (3/2)kT."
+},
+{
+"id": "phy-12-m2",
+"ch": "phy-12",
+"subj": "Physics",
+"q": "If the absolute temperature of a gas is made four times, its rms speed becomes:",
+"o": [
+"Unchanged",
+"Double",
+"Four times",
+"Half"
+],
+"a": 1,
+"e": "v_rms ∝ √T, so quadrupling T doubles the speed."
+},
+{
+"id": "phy-12-m3",
+"ch": "phy-12",
+"subj": "Physics",
+"q": "How many degrees of freedom does a monatomic gas molecule have?",
+"o": [
+"1",
+"5",
+"3",
+"6"
+],
+"a": 2,
+"e": "A monatomic molecule has only 3 translational degrees of freedom."
+},
+{
+"id": "phy-13-m1",
+"ch": "phy-13",
+"subj": "Physics",
+"q": "If the length of a simple pendulum is made four times, its time period:",
+"o": [
+"Halves",
+"Becomes four times",
+"Is unchanged",
+"Doubles"
+],
+"a": 3,
+"e": "T = 2π√(L/g), so T ∝ √L and quadrupling L doubles T."
+},
+{
+"id": "phy-13-m2",
+"ch": "phy-13",
+"subj": "Physics",
+"q": "In simple harmonic motion, the acceleration is maximum at:",
+"o": [
+"The extreme positions",
+"The mean position",
+"Halfway",
+"Never"
+],
+"a": 0,
+"e": "a = −ω²x, so it is largest where the displacement is largest."
+},
+{
+"id": "phy-13-m3",
+"ch": "phy-13",
+"subj": "Physics",
+"q": "A particle executes SHM at 5 Hz. What is its time period?",
+"o": [
+"5 s",
+"0.2 s",
+"0.5 s",
+"2 s"
+],
+"a": 1,
+"e": "T = 1/f = 1/5 = 0.2 s."
+},
+{
+"id": "phy-14-m1",
+"ch": "phy-14",
+"subj": "Physics",
+"q": "A wave has frequency 500 Hz and wavelength 0.68 m. What is its speed?",
+"o": [
+"735 m/s",
+"0.00136 m/s",
+"340 m/s",
+"34 m/s"
+],
+"a": 2,
+"e": "v = fλ = 500 × 0.68 = 340 m/s."
+},
+{
+"id": "phy-14-m2",
+"ch": "phy-14",
+"subj": "Physics",
+"q": "Sound waves in air are:",
+"o": [
+"Transverse",
+"Longitudinal",
+"Both",
+"Electromagnetic"
+],
+"a": 1,
+"e": "Air particles vibrate along the direction of travel, so the waves are longitudinal."
+},
+{
+"id": "phy-14-m3",
+"ch": "phy-14",
+"subj": "Physics",
+"q": "Two tuning forks of 256 Hz and 260 Hz sound together. The beat frequency is:",
+"o": [
+"2 Hz",
+"258 Hz",
+"516 Hz",
+"4 Hz"
+],
+"a": 3,
+"e": "Beat frequency = |f₁ − f₂| = 4 Hz."
+},
+{
+"id": "chem-02-m1",
+"ch": "chem-02",
+"subj": "Chemistry",
+"q": "How many neutrons are in ²³Na (atomic number 11)?",
+"o": [
+"12",
+"11",
+"23",
+"34"
+],
+"a": 0,
+"e": "Neutrons = mass number − atomic number = 23 − 11 = 12."
+},
+{
+"id": "chem-02-m2",
+"ch": "chem-02",
+"subj": "Chemistry",
+"q": "What is the maximum number of electrons in the shell with n = 3?",
+"o": [
+"8",
+"18",
+"32",
+"2"
+],
+"a": 1,
+"e": "The maximum is 2n² = 2 × 9 = 18."
+},
+{
+"id": "chem-02-m3",
+"ch": "chem-02",
+"subj": "Chemistry",
+"q": "Which quantum number determines the shape of an orbital?",
+"o": [
+"Principal (n)",
+"Magnetic (m)",
+"Azimuthal (l)",
+"Spin (s)"
+],
+"a": 2,
+"e": "The azimuthal quantum number l gives the shape: 0 is s, 1 is p, 2 is d."
+},
+{
+"id": "chem-04-m1",
+"ch": "chem-04",
+"subj": "Chemistry",
+"q": "What is the shape of the NH₃ molecule?",
+"o": [
+"Planar triangular",
+"Tetrahedral",
+"Linear",
+"Trigonal pyramidal"
+],
+"a": 3,
+"e": "Nitrogen has three bond pairs and one lone pair, giving a trigonal pyramidal shape."
+},
+{
+"id": "chem-04-m2",
+"ch": "chem-04",
+"subj": "Chemistry",
+"q": "What is the bond order of N₂?",
+"o": [
+"3",
+"1",
+"2",
+"2.5"
+],
+"a": 0,
+"e": "N₂ has a triple bond, so the bond order is 3."
+},
+{
+"id": "chem-04-m3",
+"ch": "chem-04",
+"subj": "Chemistry",
+"q": "What is the hybridisation of carbon in CH₄?",
+"o": [
+"sp",
+"sp³",
+"sp²",
+"sp³d"
+],
+"a": 1,
+"e": "Four sigma bonds and no lone pairs mean sp³ hybridisation."
+},
+{
+"id": "chem-05-m1",
+"ch": "chem-05",
+"subj": "Chemistry",
+"q": "For an exothermic reaction, ΔH is:",
+"o": [
+"Positive",
+"Zero",
+"Negative",
+"Infinite"
+],
+"a": 2,
+"e": "Exothermic reactions release heat, so ΔH < 0."
+},
+{
+"id": "chem-05-m2",
+"ch": "chem-05",
+"subj": "Chemistry",
+"q": "Which of these is a state function?",
+"o": [
+"Heat",
+"Work",
+"Enthalpy",
+"None of these"
+],
+"a": 2,
+"e": "Enthalpy depends only on the state. Heat and work depend on the path."
+},
+{
+"id": "chem-05-m3",
+"ch": "chem-05",
+"subj": "Chemistry",
+"q": "In which change does entropy increase?",
+"o": [
+"Water freezes",
+"Gas condenses",
+"Crystal forms from solution",
+"Ice melts"
+],
+"a": 3,
+"e": "Melting turns an ordered solid into a more disordered liquid."
+},
+{
+"id": "chem-06-m1",
+"ch": "chem-06",
+"subj": "Chemistry",
+"q": "For N₂ + 3H₂ ⇌ 2NH₃, increasing the pressure shifts the equilibrium:",
+"o": [
+"Forward",
+"Backward",
+"Nowhere",
+"It stops"
+],
+"a": 0,
+"e": "The forward reaction reduces the number of gas moles (4 to 2), so high pressure favours it."
+},
+{
+"id": "chem-06-m2",
+"ch": "chem-06",
+"subj": "Chemistry",
+"q": "What is the pH of 0.01 M HCl at 25 °C?",
+"o": [
+"1",
+"2",
+"12",
+"0.01"
+],
+"a": 1,
+"e": "[H⁺] = 10⁻², so pH = 2."
+},
+{
+"id": "chem-06-m3",
+"ch": "chem-06",
+"subj": "Chemistry",
+"q": "A catalyst in a reversible reaction:",
+"o": [
+"Shifts equilibrium forward",
+"Changes the value of K",
+"Speeds up forward and backward reactions equally",
+"Lowers ΔH"
+],
+"a": 2,
+"e": "A catalyst reaches equilibrium faster but does not change K or the position."
+},
+{
+"id": "chem-07-m1",
+"ch": "chem-07",
+"subj": "Chemistry",
+"q": "What is the oxidation number of Mn in KMnO₄?",
+"o": [
+"+2",
+"+4",
+"+6",
+"+7"
+],
+"a": 3,
+"e": "+1 + x + 4(−2) = 0, so x = +7."
+},
+{
+"id": "chem-07-m2",
+"ch": "chem-07",
+"subj": "Chemistry",
+"q": "In Zn + Cu²⁺ → Zn²⁺ + Cu, the oxidising agent is:",
+"o": [
+"Cu²⁺",
+"Zn",
+"Zn²⁺",
+"Cu"
+],
+"a": 0,
+"e": "Cu²⁺ gains electrons (is reduced), so it oxidises zinc."
+},
+{
+"id": "chem-07-m3",
+"ch": "chem-07",
+"subj": "Chemistry",
+"q": "What is the oxidation number of sulphur in H₂SO₄?",
+"o": [
+"+2",
+"+6",
+"+4",
+"−2"
+],
+"a": 1,
+"e": "2(+1) + x + 4(−2) = 0, so x = +6."
+},
+{
+"id": "chem-08-m1",
+"ch": "chem-08",
+"subj": "Chemistry",
+"q": "What is the IUPAC name of CH₃CH₂CH₂OH?",
+"o": [
+"Propan-2-ol",
+"Propanal",
+"Propan-1-ol",
+"Ethanol"
+],
+"a": 2,
+"e": "Three carbons with the –OH on carbon 1 gives propan-1-ol."
+},
+{
+"id": "chem-08-m2",
+"ch": "chem-08",
+"subj": "Chemistry",
+"q": "Which carbocation is the most stable?",
+"o": [
+"Primary",
+"Secondary",
+"Methyl",
+"Tertiary"
+],
+"a": 3,
+"e": "Tertiary carbocations are stabilised by three alkyl groups through hyperconjugation and the inductive effect."
+},
+{
+"id": "chem-08-m3",
+"ch": "chem-08",
+"subj": "Chemistry",
+"q": "The functional group of an aldehyde is:",
+"o": [
+"–CHO",
+"–COOH",
+"–OH",
+"–CO–"
+],
+"a": 0,
+"e": "Aldehydes contain the –CHO group."
+},
+{
+"id": "chem-09-m1",
+"ch": "chem-09",
+"subj": "Chemistry",
+"q": "What is the general formula of alkenes?",
+"o": [
+"CₙH₂ₙ₊₂",
+"CₙH₂ₙ",
+"CₙH₂ₙ₋₂",
+"CₙHₙ"
+],
+"a": 1,
+"e": "Alkenes have one double bond and fit CₙH₂ₙ."
+},
+{
+"id": "chem-09-m2",
+"ch": "chem-09",
+"subj": "Chemistry",
+"q": "Which reagent is decolourised by an alkene?",
+"o": [
+"Aqueous NaOH",
+"Distilled water",
+"Bromine water",
+"Dilute HCl"
+],
+"a": 2,
+"e": "Bromine adds across the double bond, so the orange colour disappears."
+},
+{
+"id": "chem-09-m3",
+"ch": "chem-09",
+"subj": "Chemistry",
+"q": "HBr adds to propene by Markovnikov's rule to give mainly:",
+"o": [
+"1-bromopropane",
+"Propane",
+"1,2-dibromopropane",
+"2-bromopropane"
+],
+"a": 3,
+"e": "The hydrogen goes to the carbon with more hydrogens, so bromine ends up on carbon 2."
+},
+{
+"id": "math-01-m1",
+"ch": "math-01",
+"subj": "Mathematics",
+"q": "How many subsets does a set with 3 elements have?",
+"o": [
+"8",
+"3",
+"6",
+"9"
+],
+"a": 0,
+"e": "The number of subsets is 2³ = 8."
+},
+{
+"id": "math-01-m2",
+"ch": "math-01",
+"subj": "Mathematics",
+"q": "If n(A) = 5, n(B) = 4 and n(A ∩ B) = 2, then n(A ∪ B) is:",
+"o": [
+"9",
+"7",
+"11",
+"6"
+],
+"a": 1,
+"e": "n(A ∪ B) = 5 + 4 − 2 = 7."
+},
+{
+"id": "math-01-m3",
+"ch": "math-01",
+"subj": "Mathematics",
+"q": "If A = {1, 2, 3, 4} and B = {3, 4, 5}, then A − B is:",
+"o": [
+"{5}",
+"{3, 4}",
+"{1, 2}",
+"{1, 2, 5}"
+],
+"a": 2,
+"e": "A − B has the elements of A that are not in B."
+},
+{
+"id": "math-02-m1",
+"ch": "math-02",
+"subj": "Mathematics",
+"q": "If f(x) = 2x + 3, then f(2) is:",
+"o": [
+"5",
+"9",
+"4",
+"7"
+],
+"a": 3,
+"e": "f(2) = 2(2) + 3 = 7."
+},
+{
+"id": "math-02-m2",
+"ch": "math-02",
+"subj": "Mathematics",
+"q": "What is the domain of f(x) = √(x − 2)?",
+"o": [
+"x ≥ 2",
+"x > 2",
+"x ≤ 2",
+"All real numbers"
+],
+"a": 0,
+"e": "The expression under the root must be non-negative, so x ≥ 2."
+},
+{
+"id": "math-02-m3",
+"ch": "math-02",
+"subj": "Mathematics",
+"q": "If a set A has 3 elements, how many elements does A × A have?",
+"o": [
+"6",
+"9",
+"8",
+"3"
+],
+"a": 1,
+"e": "n(A × A) = 3 × 3 = 9."
+},
+{
+"id": "math-03-m1",
+"ch": "math-03",
+"subj": "Mathematics",
+"q": "What is the value of sin 30° + cos 60°?",
+"o": [
+"1/2",
+"√3/2",
+"1",
+"0"
+],
+"a": 2,
+"e": "1/2 + 1/2 = 1."
+},
+{
+"id": "math-05-m1",
+"ch": "math-05",
+"subj": "Mathematics",
+"q": "The solution of 2x + 3 > 7 is:",
+"o": [
+"x < 2",
+"x > 5",
+"x < 5",
+"x > 2"
+],
+"a": 3,
+"e": "2x > 4, so x > 2."
+},
+{
+"id": "math-05-m2",
+"ch": "math-05",
+"subj": "Mathematics",
+"q": "The solution of |x| < 3 is:",
+"o": [
+"−3 < x < 3",
+"x < 3",
+"x > 3 or x < −3",
+"x > −3"
+],
+"a": 0,
+"e": "|x| < a means −a < x < a."
+},
+{
+"id": "math-05-m3",
+"ch": "math-05",
+"subj": "Mathematics",
+"q": "If −2x > 6, then:",
+"o": [
+"x > −3",
+"x < −3",
+"x > 3",
+"x < 3"
+],
+"a": 1,
+"e": "Dividing by a negative number reverses the inequality, so x < −3."
+},
+{
+"id": "math-06-m1",
+"ch": "math-06",
+"subj": "Mathematics",
+"q": "What is the value of 5!?",
+"o": [
+"24",
+"60",
+"120",
+"720"
+],
+"a": 2,
+"e": "5! = 5 × 4 × 3 × 2 × 1 = 120."
+},
+{
+"id": "math-06-m2",
+"ch": "math-06",
+"subj": "Mathematics",
+"q": "What is the value of ⁵C₂?",
+"o": [
+"5",
+"20",
+"25",
+"10"
+],
+"a": 3,
+"e": "⁵C₂ = (5 × 4) / (2 × 1) = 10."
+},
+{
+"id": "math-06-m3",
+"ch": "math-06",
+"subj": "Mathematics",
+"q": "In how many distinct ways can the letters of LEVEL be arranged?",
+"o": [
+"30",
+"120",
+"60",
+"15"
+],
+"a": 0,
+"e": "5! / (2! × 2!) = 30, since L and E each repeat twice."
+},
+{
+"id": "math-07-m1",
+"ch": "math-07",
+"subj": "Mathematics",
+"q": "How many terms are in the expansion of (a + b)⁸?",
+"o": [
+"8",
+"9",
+"10",
+"7"
+],
+"a": 1,
+"e": "(a + b)ⁿ has n + 1 terms."
+},
+{
+"id": "math-07-m2",
+"ch": "math-07",
+"subj": "Mathematics",
+"q": "What is the coefficient of x² in (1 + x)⁵?",
+"o": [
+"5",
+"15",
+"10",
+"20"
+],
+"a": 2,
+"e": "The coefficient is ⁵C₂ = 10."
+},
+{
+"id": "math-07-m3",
+"ch": "math-07",
+"subj": "Mathematics",
+"q": "What is the sum of the coefficients in the expansion of (1 + x)⁴?",
+"o": [
+"8",
+"4",
+"32",
+"16"
+],
+"a": 3,
+"e": "Put x = 1: 2⁴ = 16."
+},
+{
+"id": "math-08-m1",
+"ch": "math-08",
+"subj": "Mathematics",
+"q": "The first term of an AP is 2 and the common difference is 3. What is the 10th term?",
+"o": [
+"29",
+"27",
+"32",
+"30"
+],
+"a": 0,
+"e": "a₁₀ = 2 + 9 × 3 = 29."
+},
+{
+"id": "math-08-m2",
+"ch": "math-08",
+"subj": "Mathematics",
+"q": "What is the sum of the first 10 natural numbers?",
+"o": [
+"45",
+"55",
+"50",
+"110"
+],
+"a": 1,
+"e": "n(n + 1)/2 = 10 × 11 / 2 = 55."
+},
+{
+"id": "math-08-m3",
+"ch": "math-08",
+"subj": "Mathematics",
+"q": "What is the 6th term of the GP 2, 4, 8, ...?",
+"o": [
+"32",
+"128",
+"64",
+"48"
+],
+"a": 2,
+"e": "a₆ = 2 × 2⁵ = 64."
+},
+{
+"id": "math-09-m1",
+"ch": "math-09",
+"subj": "Mathematics",
+"q": "What is the slope of the line through (1, 2) and (3, 6)?",
+"o": [
+"1",
+"3",
+"4",
+"2"
+],
+"a": 3,
+"e": "Slope = (6 − 2) / (3 − 1) = 2."
+},
+{
+"id": "math-09-m2",
+"ch": "math-09",
+"subj": "Mathematics",
+"q": "What is the distance of the origin from the line 3x + 4y − 10 = 0?",
+"o": [
+"2",
+"1",
+"5",
+"10"
+],
+"a": 0,
+"e": "d = |−10| / √(9 + 16) = 10 / 5 = 2."
+},
+{
+"id": "math-09-m3",
+"ch": "math-09",
+"subj": "Mathematics",
+"q": "A line has slope 2. A line perpendicular to it has slope:",
+"o": [
+"2",
+"−1/2",
+"−2",
+"1/2"
+],
+"a": 1,
+"e": "The product of the slopes of perpendicular lines is −1."
+},
+{
+"id": "math-10-m1",
+"ch": "math-10",
+"subj": "Mathematics",
+"q": "The circle x² + y² = 25 has:",
+"o": [
+"Centre (0, 0), radius 25",
+"Centre (5, 5), radius 5",
+"Centre (0, 0), radius 5",
+"Centre (0, 0), radius √5"
+],
+"a": 2,
+"e": "x² + y² = r² has centre at the origin and radius r = 5."
+},
+{
+"id": "math-10-m2",
+"ch": "math-10",
+"subj": "Mathematics",
+"q": "The eccentricity of a parabola is:",
+"o": [
+"0",
+"Less than 1",
+"Greater than 1",
+"1"
+],
+"a": 3,
+"e": "For a parabola, e = 1."
+},
+{
+"id": "math-10-m3",
+"ch": "math-10",
+"subj": "Mathematics",
+"q": "What is the focus of the parabola y² = 8x?",
+"o": [
+"(2, 0)",
+"(4, 0)",
+"(0, 2)",
+"(8, 0)"
+],
+"a": 0,
+"e": "y² = 4ax with 4a = 8 gives a = 2, so the focus is (a, 0) = (2, 0)."
+},
+{
+"id": "math-11-m1",
+"ch": "math-11",
+"subj": "Mathematics",
+"q": "What is the distance of the point (3, 4, 0) from the origin?",
+"o": [
+"3",
+"5",
+"4",
+"7"
+],
+"a": 1,
+"e": "√(9 + 16 + 0) = 5."
+},
+{
+"id": "math-11-m2",
+"ch": "math-11",
+"subj": "Mathematics",
+"q": "What is the distance between (1, 2, 3) and (4, 6, 3)?",
+"o": [
+"4",
+"7",
+"5",
+"√7"
+],
+"a": 2,
+"e": "√(3² + 4² + 0²) = 5."
+},
+{
+"id": "math-11-m3",
+"ch": "math-11",
+"subj": "Mathematics",
+"q": "The point (2, −3, 0) lies in the:",
+"o": [
+"xy-plane",
+"yz-plane",
+"zx-plane",
+"None of these"
+],
+"a": 0,
+"e": "Its z-coordinate is 0, so it lies in the xy-plane."
+},
+{
+"id": "math-12-m1",
+"ch": "math-12",
+"subj": "Mathematics",
+"q": "What is lim (x → 0) sin x / x?",
+"o": [
+"0",
+"1",
+"∞",
+"Does not exist"
+],
+"a": 1,
+"e": "This is a standard limit and equals 1."
+},
+{
+"id": "math-12-m2",
+"ch": "math-12",
+"subj": "Mathematics",
+"q": "What is d/dx of x³?",
+"o": [
+"x²",
+"3x",
+"x³/3",
+"3x²"
+],
+"a": 3,
+"e": "Power rule: d/dx xⁿ = n xⁿ⁻¹."
+},
+{
+"id": "math-12-m3",
+"ch": "math-12",
+"subj": "Mathematics",
+"q": "If f(x) = x² + 3x, what is f′(2)?",
+"o": [
+"7",
+"10",
+"4",
+"8"
+],
+"a": 0,
+"e": "f′(x) = 2x + 3, so f′(2) = 7."
+},
+{
+"id": "math-13-m1",
+"ch": "math-13",
+"subj": "Mathematics",
+"q": "What is the mean of 2, 4, 6, 8, 10?",
+"o": [
+"5",
+"6",
+"7",
+"30"
+],
+"a": 1,
+"e": "Sum = 30, and 30 / 5 = 6."
+},
+{
+"id": "math-13-m2",
+"ch": "math-13",
+"subj": "Mathematics",
+"q": "What is the median of 3, 1, 4, 2, 5?",
+"o": [
+"2",
+"4",
+"3",
+"5"
+],
+"a": 2,
+"e": "Sorted: 1, 2, 3, 4, 5. The middle value is 3."
+},
+{
+"id": "math-13-m3",
+"ch": "math-13",
+"subj": "Mathematics",
+"q": "Variance is equal to:",
+"o": [
+"The square root of the SD",
+"Twice the SD",
+"SD divided by mean",
+"The square of the SD"
+],
+"a": 3,
+"e": "Standard deviation is the square root of variance, so variance = SD²."
+},
+{
+"id": "math-14-m1",
+"ch": "math-14",
+"subj": "Mathematics",
+"q": "Two fair coins are tossed. What is the probability of two heads?",
+"o": [
+"1/4",
+"1/2",
+"1/3",
+"3/4"
+],
+"a": 0,
+"e": "One favourable outcome (HH) out of four equally likely outcomes."
+},
+{
+"id": "math-14-m2",
+"ch": "math-14",
+"subj": "Mathematics",
+"q": "If P(A) = 0.3, then P(not A) is:",
+"o": [
+"0.3",
+"0.7",
+"1.3",
+"0.03"
+],
+"a": 1,
+"e": "P(A′) = 1 − 0.3 = 0.7."
+},
+{
+"id": "math-14-m3",
+"ch": "math-14",
+"subj": "Mathematics",
+"q": "A fair die is rolled. What is the probability of an even number?",
+"o": [
+"1/6",
+"1/3",
+"1/2",
+"2/3"
+],
+"a": 2,
+"e": "Three even outcomes (2, 4, 6) out of six."
+},
+{
+"id": "bio-01-m1",
+"ch": "bio-01",
+"subj": "Biology",
+"q": "What is the basic unit of classification?",
+"o": [
+"Genus",
+"Family",
+"Order",
+"Species"
+],
+"a": 3,
+"e": "The species is the basic unit of taxonomic classification."
+},
+{
+"id": "bio-01-m2",
+"ch": "bio-01",
+"subj": "Biology",
+"q": "Binomial nomenclature was introduced by:",
+"o": [
+"Linnaeus",
+"Darwin",
+"Mendel",
+"Aristotle"
+],
+"a": 0,
+"e": "Carolus Linnaeus introduced the two-word naming system."
+},
+{
+"id": "bio-01-m3",
+"ch": "bio-01",
+"subj": "Biology",
+"q": "Which of these taxonomic categories is the highest?",
+"o": [
+"Class",
+"Kingdom",
+"Order",
+"Family"
+],
+"a": 1,
+"e": "The hierarchy runs Kingdom, Phylum, Class, Order, Family, Genus, Species."
+},
+{
+"id": "bio-02-m1",
+"ch": "bio-02",
+"subj": "Biology",
+"q": "The five-kingdom classification was proposed by:",
+"o": [
+"Linnaeus",
+"Haeckel",
+"R. H. Whittaker",
+"Copeland"
+],
+"a": 2,
+"e": "R. H. Whittaker proposed the five-kingdom system in 1969."
+},
+{
+"id": "bio-02-m2",
+"ch": "bio-02",
+"subj": "Biology",
+"q": "Bacteria are placed in the kingdom:",
+"o": [
+"Protista",
+"Fungi",
+"Plantae",
+"Monera"
+],
+"a": 3,
+"e": "All prokaryotes are in Kingdom Monera."
+},
+{
+"id": "bio-02-m3",
+"ch": "bio-02",
+"subj": "Biology",
+"q": "Mycorrhiza is a symbiotic association between a fungus and:",
+"o": [
+"Roots of higher plants",
+"Algae",
+"Animals",
+"Bacteria"
+],
+"a": 0,
+"e": "The fungus helps absorb minerals and the plant supplies food."
+},
+{
+"id": "bio-03-m1",
+"ch": "bio-03",
+"subj": "Biology",
+"q": "Which group is called the 'amphibians of the plant kingdom'?",
+"o": [
+"Algae",
+"Bryophytes",
+"Pteridophytes",
+"Gymnosperms"
+],
+"a": 1,
+"e": "Bryophytes live on land but need water for fertilisation."
+},
+{
+"id": "bio-03-m2",
+"ch": "bio-03",
+"subj": "Biology",
+"q": "Plants with naked seeds belong to:",
+"o": [
+"Angiosperms",
+"Pteridophytes",
+"Gymnosperms",
+"Bryophytes"
+],
+"a": 2,
+"e": "Gymnosperm seeds are not enclosed in an ovary or fruit."
+},
+{
+"id": "bio-03-m3",
+"ch": "bio-03",
+"subj": "Biology",
+"q": "The dominant phase in the life cycle of a fern is the:",
+"o": [
+"Gametophyte",
+"Zygote",
+"Protonema",
+"Sporophyte"
+],
+"a": 3,
+"e": "The visible fern plant is the diploid sporophyte."
+},
+{
+"id": "bio-04-m1",
+"ch": "bio-04",
+"subj": "Biology",
+"q": "Animals that have a notochord at some stage belong to phylum:",
+"o": [
+"Chordata",
+"Arthropoda",
+"Mollusca",
+"Porifera"
+],
+"a": 0,
+"e": "Having a notochord at some stage is the defining feature of Chordata."
+},
+{
+"id": "bio-04-m2",
+"ch": "bio-04",
+"subj": "Biology",
+"q": "Which phylum is acoelomate (has no body cavity)?",
+"o": [
+"Annelida",
+"Platyhelminthes",
+"Arthropoda",
+"Mollusca"
+],
+"a": 1,
+"e": "Flatworms lack a body cavity."
+},
+{
+"id": "bio-04-m3",
+"ch": "bio-04",
+"subj": "Biology",
+"q": "Which feature is unique to mammals?",
+"o": [
+"Feathers",
+"Scales",
+"Mammary glands",
+"Gills"
+],
+"a": 2,
+"e": "Mammary glands for feeding young are the defining mammalian feature."
+},
+{
+"id": "bio-05-m1",
+"ch": "bio-05",
+"subj": "Biology",
+"q": "Which root system is typical of dicotyledonous plants?",
+"o": [
+"Fibrous",
+"Adventitious only",
+"None",
+"Tap root"
+],
+"a": 3,
+"e": "Dicots usually have a tap root system, while monocots have fibrous roots."
+},
+{
+"id": "bio-05-m2",
+"ch": "bio-05",
+"subj": "Biology",
+"q": "Parallel venation is found in the leaves of:",
+"o": [
+"Monocots",
+"Dicots",
+"Both",
+"Neither"
+],
+"a": 0,
+"e": "Monocot leaves show parallel venation. Dicots show reticulate venation."
+},
+{
+"id": "bio-05-m3",
+"ch": "bio-05",
+"subj": "Biology",
+"q": "A flower with both stamens and carpels is called:",
+"o": [
+"Bisexual",
+"Unisexual",
+"Sterile",
+"Neuter"
+],
+"a": 0,
+"e": "Bisexual (hermaphrodite) flowers have both male and female parts."
+},
+{
+"id": "bio-06-m1",
+"ch": "bio-06",
+"subj": "Biology",
+"q": "Which tissue transports water in plants?",
+"o": [
+"Phloem",
+"Xylem",
+"Cambium",
+"Cortex"
+],
+"a": 1,
+"e": "Xylem carries water and minerals upward from the roots."
+},
+{
+"id": "bio-06-m2",
+"ch": "bio-06",
+"subj": "Biology",
+"q": "Secondary growth in dicot stems is due to:",
+"o": [
+"Apical meristem",
+"Intercalary meristem",
+"Lateral meristem (cambium)",
+"Epidermis"
+],
+"a": 2,
+"e": "Vascular and cork cambium increase the girth of the stem."
+},
+{
+"id": "bio-06-m3",
+"ch": "bio-06",
+"subj": "Biology",
+"q": "Companion cells are associated with:",
+"o": [
+"Vessels",
+"Tracheids",
+"Fibres",
+"Sieve tube elements"
+],
+"a": 3,
+"e": "Companion cells support the sieve tube elements in phloem."
+},
+{
+"id": "bio-07-m1",
+"ch": "bio-07",
+"subj": "Biology",
+"q": "Simple squamous epithelium is found in:",
+"o": [
+"Walls of blood vessels and alveoli",
+"Lining of the stomach",
+"Surface of the skin",
+"Lining of the fallopian tube"
+],
+"a": 0,
+"e": "Its thin, flat cells suit diffusion and filtration."
+},
+{
+"id": "bio-07-m2",
+"ch": "bio-07",
+"subj": "Biology",
+"q": "Which tissue connects muscle to bone?",
+"o": [
+"Ligament",
+"Tendon",
+"Cartilage",
+"Adipose tissue"
+],
+"a": 1,
+"e": "Tendons join muscle to bone. Ligaments join bone to bone."
+},
+{
+"id": "bio-07-m3",
+"ch": "bio-07",
+"subj": "Biology",
+"q": "Cardiac muscle is:",
+"o": [
+"Smooth and voluntary",
+"Striated and voluntary",
+"Striated and involuntary",
+"Smooth and involuntary"
+],
+"a": 2,
+"e": "Cardiac muscle is striated but not under voluntary control."
+},
+{
+"id": "bio-09-m1",
+"ch": "bio-09",
+"subj": "Biology",
+"q": "Most enzymes are:",
+"o": [
+"Lipids",
+"Carbohydrates",
+"Nucleic acids",
+"Proteins"
+],
+"a": 3,
+"e": "With the exception of ribozymes, enzymes are proteins."
+},
+{
+"id": "bio-09-m2",
+"ch": "bio-09",
+"subj": "Biology",
+"q": "Which of these is a polysaccharide?",
+"o": [
+"Starch",
+"Glucose",
+"Sucrose",
+"Fructose"
+],
+"a": 0,
+"e": "Starch is a long chain of glucose units."
+},
+{
+"id": "bio-09-m3",
+"ch": "bio-09",
+"subj": "Biology",
+"q": "Amino acids are linked together by:",
+"o": [
+"Glycosidic bonds",
+"Peptide bonds",
+"Hydrogen bonds",
+"Ester bonds"
+],
+"a": 1,
+"e": "A peptide bond forms between the –COOH of one amino acid and the –NH₂ of the next."
+},
+{
+"id": "bio-10-m1",
+"ch": "bio-10",
+"subj": "Biology",
+"q": "Chromosomes line up at the equatorial plate during:",
+"o": [
+"Prophase",
+"Anaphase",
+"Metaphase",
+"Telophase"
+],
+"a": 2,
+"e": "Chromosomes align at the metaphase plate before separating."
+},
+{
+"id": "bio-10-m2",
+"ch": "bio-10",
+"subj": "Biology",
+"q": "Crossing over occurs during:",
+"o": [
+"Meiosis II",
+"Metaphase of mitosis",
+"G1 phase",
+"Prophase I of meiosis"
+],
+"a": 3,
+"e": "Homologous chromosomes exchange segments in pachytene of prophase I."
+},
+{
+"id": "bio-10-m3",
+"ch": "bio-10",
+"subj": "Biology",
+"q": "Meiosis produces:",
+"o": [
+"Four haploid cells",
+"Four diploid cells",
+"Two diploid cells",
+"Two haploid cells"
+],
+"a": 0,
+"e": "One diploid cell divides twice to give four haploid cells."
+},
+{
+"id": "bio-11-m1",
+"ch": "bio-11",
+"subj": "Biology",
+"q": "Water moves across a membrane from a region of:",
+"o": [
+"Lower to higher water potential",
+"Higher to lower water potential",
+"Lower to higher solute concentration only",
+"Equal water potential"
+],
+"a": 1,
+"e": "Water always moves down its water potential gradient."
+},
+{
+"id": "bio-11-m2",
+"ch": "bio-11",
+"subj": "Biology",
+"q": "Stomata open when the guard cells become:",
+"o": [
+"Flaccid",
+"Plasmolysed",
+"Turgid",
+"Dead"
+],
+"a": 2,
+"e": "Turgid guard cells bow outward, opening the pore."
+},
+{
+"id": "bio-11-m3",
+"ch": "bio-11",
+"subj": "Biology",
+"q": "The ascent of sap in tall trees is best explained by:",
+"o": [
+"Root pressure alone",
+"Simple diffusion",
+"Capillarity alone",
+"Cohesion-tension theory"
+],
+"a": 3,
+"e": "Transpiration pull and the cohesion of water molecules lift the water column."
+},
+{
+"id": "bio-12-m1",
+"ch": "bio-12",
+"subj": "Biology",
+"q": "Which bacterium fixes nitrogen symbiotically in legume root nodules?",
+"o": [
+"Rhizobium",
+"Azotobacter",
+"Nitrobacter",
+"Clostridium"
+],
+"a": 0,
+"e": "Rhizobium lives in root nodules of legumes."
+},
+{
+"id": "bio-12-m2",
+"ch": "bio-12",
+"subj": "Biology",
+"q": "Which element is a constituent of chlorophyll?",
+"o": [
+"Iron",
+"Magnesium",
+"Calcium",
+"Zinc"
+],
+"a": 1,
+"e": "Magnesium sits at the centre of the chlorophyll molecule."
+},
+{
+"id": "bio-12-m3",
+"ch": "bio-12",
+"subj": "Biology",
+"q": "Which of these is a macronutrient for plants?",
+"o": [
+"Zinc",
+"Boron",
+"Nitrogen",
+"Copper"
+],
+"a": 2,
+"e": "Nitrogen is needed in large amounts. The others are micronutrients."
+},
+{
+"id": "bio-13-m1",
+"ch": "bio-13",
+"subj": "Biology",
+"q": "The light reactions of photosynthesis take place in the:",
+"o": [
+"Stroma",
+"Mitochondrial matrix",
+"Cytoplasm",
+"Thylakoid membranes"
+],
+"a": 3,
+"e": "Light reactions occur on the thylakoid membranes of the grana."
+},
+{
+"id": "bio-13-m2",
+"ch": "bio-13",
+"subj": "Biology",
+"q": "What is the first stable product of CO₂ fixation in C₃ plants?",
+"o": [
+"3-phosphoglyceric acid",
+"Oxaloacetic acid",
+"RuBP",
+"Malic acid"
+],
+"a": 0,
+"e": "RuBisCO fixes CO₂ onto RuBP and the first stable product is 3-PGA."
+},
+{
+"id": "bio-13-m3",
+"ch": "bio-13",
+"subj": "Biology",
+"q": "The oxygen released in photosynthesis comes from:",
+"o": [
+"Carbon dioxide",
+"Water",
+"Glucose",
+"ATP"
+],
+"a": 1,
+"e": "Photolysis of water releases oxygen."
+},
+{
+"id": "bio-14-m1",
+"ch": "bio-14",
+"subj": "Biology",
+"q": "What is the net gain of ATP from glycolysis of one glucose molecule?",
+"o": [
+"4",
+"36",
+"2",
+"38"
+],
+"a": 2,
+"e": "Four ATP are made and two are used, so the net gain is 2."
+},
+{
+"id": "bio-14-m2",
+"ch": "bio-14",
+"subj": "Biology",
+"q": "The Krebs cycle takes place in the:",
+"o": [
+"Cytoplasm",
+"Thylakoid",
+"Nucleus",
+"Mitochondrial matrix"
+],
+"a": 3,
+"e": "The enzymes of the Krebs cycle are in the mitochondrial matrix."
+},
+{
+"id": "bio-14-m3",
+"ch": "bio-14",
+"subj": "Biology",
+"q": "The respiratory quotient for carbohydrates is:",
+"o": [
+"1",
+"0.7",
+"0.9",
+"Greater than 1"
+],
+"a": 0,
+"e": "Equal volumes of CO₂ released and O₂ used give RQ = 1."
+},
+{
+"id": "bio-15-m1",
+"ch": "bio-15",
+"subj": "Biology",
+"q": "Which hormone promotes cell elongation?",
+"o": [
+"Abscisic acid",
+"Auxin",
+"Ethylene",
+"Cytokinin"
+],
+"a": 1,
+"e": "Auxins such as IAA promote elongation of stems and coleoptiles."
+},
+{
+"id": "bio-15-m2",
+"ch": "bio-15",
+"subj": "Biology",
+"q": "Fruit ripening is promoted by:",
+"o": [
+"Gibberellin",
+"Cytokinin",
+"Ethylene",
+"ABA"
+],
+"a": 2,
+"e": "Ethylene is the gaseous ripening hormone."
+},
+{
+"id": "bio-15-m3",
+"ch": "bio-15",
+"subj": "Biology",
+"q": "Which hormone is called the stress hormone of plants?",
+"o": [
+"IAA",
+"GA",
+"Kinetin",
+"ABA"
+],
+"a": 3,
+"e": "Abscisic acid helps plants cope with stress such as drought."
+},
+{
+"id": "bio-16-m1",
+"ch": "bio-16",
+"subj": "Biology",
+"q": "Which enzyme is present in saliva?",
+"o": [
+"Salivary amylase",
+"Pepsin",
+"Lipase",
+"Trypsin"
+],
+"a": 0,
+"e": "Salivary amylase starts the digestion of starch in the mouth."
+},
+{
+"id": "bio-16-m2",
+"ch": "bio-16",
+"subj": "Biology",
+"q": "Digestion of proteins begins in the:",
+"o": [
+"Mouth",
+"Stomach",
+"Small intestine",
+"Large intestine"
+],
+"a": 1,
+"e": "Pepsin in gastric juice begins protein digestion."
+},
+{
+"id": "bio-16-m3",
+"ch": "bio-16",
+"subj": "Biology",
+"q": "Most nutrients are absorbed in the:",
+"o": [
+"Stomach",
+"Large intestine",
+"Small intestine",
+"Oesophagus"
+],
+"a": 2,
+"e": "The villi of the small intestine give a large absorptive surface."
+},
+{
+"id": "bio-17-m1",
+"ch": "bio-17",
+"subj": "Biology",
+"q": "Most carbon dioxide is transported in the blood as:",
+"o": [
+"Dissolved CO₂",
+"Carbaminohaemoglobin",
+"Carbonic acid",
+"Bicarbonate"
+],
+"a": 3,
+"e": "About 70% travels as bicarbonate ions."
+},
+{
+"id": "bio-17-m2",
+"ch": "bio-17",
+"subj": "Biology",
+"q": "Which muscle is mainly responsible for breathing?",
+"o": [
+"Diaphragm",
+"Biceps",
+"Trapezius",
+"Deltoid"
+],
+"a": 0,
+"e": "Contraction of the diaphragm increases the volume of the thoracic cavity."
+},
+{
+"id": "bio-17-m3",
+"ch": "bio-17",
+"subj": "Biology",
+"q": "Gas exchange in the lungs happens in the:",
+"o": [
+"Bronchi",
+"Alveoli",
+"Trachea",
+"Pharynx"
+],
+"a": 1,
+"e": "The thin walls of the alveoli allow diffusion of gases."
+},
+{
+"id": "bio-18-m1",
+"ch": "bio-18",
+"subj": "Biology",
+"q": "Which blood group is the universal donor?",
+"o": [
+"AB positive",
+"A positive",
+"O negative",
+"B negative"
+],
+"a": 2,
+"e": "O negative red cells have no A, B or Rh antigens."
+},
+{
+"id": "bio-18-m2",
+"ch": "bio-18",
+"subj": "Biology",
+"q": "The pacemaker of the heart is the:",
+"o": [
+"AV node",
+"Purkinje fibres",
+"Bundle of His",
+"SA node"
+],
+"a": 3,
+"e": "The sinoatrial node starts each heartbeat."
+},
+{
+"id": "bio-18-m3",
+"ch": "bio-18",
+"subj": "Biology",
+"q": "Blood vessels that carry blood away from the heart are:",
+"o": [
+"Arteries",
+"Veins",
+"Capillaries",
+"Lymphatics"
+],
+"a": 0,
+"e": "Arteries carry blood away from the heart."
+},
+{
+"id": "bio-19-m1",
+"ch": "bio-19",
+"subj": "Biology",
+"q": "The functional unit of the kidney is the:",
+"o": [
+"Neuron",
+"Nephron",
+"Alveolus",
+"Villus"
+],
+"a": 1,
+"e": "Each kidney has about a million nephrons."
+},
+{
+"id": "bio-19-m2",
+"ch": "bio-19",
+"subj": "Biology",
+"q": "Which hormone increases water reabsorption in the kidney?",
+"o": [
+"Insulin",
+"Glucagon",
+"ADH (vasopressin)",
+"Thyroxine"
+],
+"a": 2,
+"e": "ADH makes the distal tubule and collecting duct more permeable to water."
+},
+{
+"id": "bio-19-m3",
+"ch": "bio-19",
+"subj": "Biology",
+"q": "The main nitrogenous waste of humans is:",
+"o": [
+"Ammonia",
+"Uric acid",
+"Creatinine",
+"Urea"
+],
+"a": 3,
+"e": "Humans are ureotelic."
+},
+{
+"id": "bio-20-m1",
+"ch": "bio-20",
+"subj": "Biology",
+"q": "The contractile proteins of muscle are:",
+"o": [
+"Actin and myosin",
+"Collagen and keratin",
+"Albumin and globulin",
+"Insulin and glucagon"
+],
+"a": 0,
+"e": "Actin and myosin filaments slide over each other to cause contraction."
+},
+{
+"id": "bio-20-m2",
+"ch": "bio-20",
+"subj": "Biology",
+"q": "How many bones are there in an adult human body?",
+"o": [
+"201",
+"206",
+"208",
+"300"
+],
+"a": 1,
+"e": "An adult skeleton has 206 bones."
+},
+{
+"id": "bio-20-m3",
+"ch": "bio-20",
+"subj": "Biology",
+"q": "The shoulder joint is a:",
+"o": [
+"Hinge joint",
+"Pivot joint",
+"Ball and socket joint",
+"Gliding joint"
+],
+"a": 2,
+"e": "It allows movement in many directions."
+},
+{
+"id": "bio-21-m1",
+"ch": "bio-21",
+"subj": "Biology",
+"q": "The structural and functional unit of the nervous system is the:",
+"o": [
+"Nephron",
+"Axon",
+"Glial cell",
+"Neuron"
+],
+"a": 3,
+"e": "The neuron is the basic unit that conducts impulses."
+},
+{
+"id": "bio-21-m2",
+"ch": "bio-21",
+"subj": "Biology",
+"q": "Which part of the brain controls balance and posture?",
+"o": [
+"Cerebellum",
+"Cerebrum",
+"Medulla",
+"Hypothalamus"
+],
+"a": 0,
+"e": "The cerebellum coordinates movement and balance."
+},
+{
+"id": "bio-21-m3",
+"ch": "bio-21",
+"subj": "Biology",
+"q": "Which neurotransmitter acts at the neuromuscular junction?",
+"o": [
+"Dopamine",
+"Acetylcholine",
+"Serotonin",
+"GABA"
+],
+"a": 1,
+"e": "Acetylcholine triggers muscle contraction."
+},
+{
+"id": "bio-22-m1",
+"ch": "bio-22",
+"subj": "Biology",
+"q": "Which hormone lowers blood glucose?",
+"o": [
+"Glucagon",
+"Cortisol",
+"Insulin",
+"Adrenaline"
+],
+"a": 2,
+"e": "Insulin from the beta cells promotes glucose uptake."
+},
+{
+"id": "bio-22-m2",
+"ch": "bio-22",
+"subj": "Biology",
+"q": "The 'master gland' of the endocrine system is the:",
+"o": [
+"Thyroid",
+"Adrenal",
+"Pancreas",
+"Pituitary"
+],
+"a": 3,
+"e": "The pituitary controls several other endocrine glands."
+},
+{
+"id": "bio-22-m3",
+"ch": "bio-22",
+"subj": "Biology",
+"q": "Deficiency of iodine causes:",
+"o": [
+"Goitre",
+"Diabetes",
+"Rickets",
+"Scurvy"
+],
+"a": 0,
+"e": "Iodine is needed to make thyroxine. Its lack enlarges the thyroid."
+}
+]
